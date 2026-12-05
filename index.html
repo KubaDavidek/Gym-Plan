@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym plan PPL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <button class="settings-trigger" type="button" aria-label="Otevřít nastavení" aria-controls="settings-panel" aria-expanded="false">
+      <span class="menu-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </header>
+
+ <main class="plan-grid">
+
+
+
+
+    <!-- #region Pondělí -->
+
+    <div class="dny">
+        <h2>Pondělí <span class="den-popis">- Prsa | Triceps | Ramena</span></h2>
+
+        <div class="partie">
+            <h3>Prsa</h3>
+          <div class="cviky">
+            <h4>Incline Bench Press(Dumbell)</h4>
+            <h4>Low Cable Fly Crossovers</h4>
+            <h4>Chest Fly (Machine)</h4>
+          </div>
+        </div>
+
+        <div class="partie">
+            <h3>Ramena</h3>
+          <div class="cviky">
+            <h4>Shoulder Press (Machine Plates)</h4>
+            <h4>Single Arm Lateral Raise (Cable)</h4>
+          </div>
+        </div>
+
+        <div class="partie">
+            <h3>Triceps</h3>
+          <div class="cviky">
+            <h4>Triceps Rope Pushdown</h4>
+            <h4>Overhead Triceps Extension (Cable)</h4> 
+          </div>
+        </div>
+    </div>
+    <!-- #endregion -->
+
+    <!-- #region Úterý -->
+
+    <div class="dny">
+        <h2>Úterý <span class="den-popis">- Záda | Biceps | Předloktí</span></h2>
+        
+        <div class="partie">
+            <h3>Záda</h3>
+          <div class="cviky">
+            <h2>Lat pulldown (Cable)</h2>
+            <h2>Seated Row (Machine)</h2>
+            <h2>Straight Arm Lat Pulldown (Cable)</h2>
+          </div>
+        </div>
+
+        <div class="partie">
+            <h3>Biceps</h3>
+          <div class="cviky">
+            <h2>Hammer Curl (Cable)</h2>
+            <h2>Preacher Curl (Machine)</h2>   
+          </div>
+        </div>
+          
+        <div class="partie">
+            <h3>Předloktí</h3>
+          <div class="cviky">
+            <h3>Behind the Back Wrist Curl (Barbell)</h3>
+            <h3>Reverse Curl (Cable)</h3>
+          </div>
+        </div>
+    </div>
+    <!-- #endregion -->
+
+    <!-- #region Čtvrtek -->
+
+    <div class="dny">
+        <h2>Čtvrtek <span class="den-popis">- Prsa | Triceps | Ramena</span></h2>
+
+        <div class="partie">
+            <h3>Prsa</h3>
+          <div class="cviky">
+            <h4>Bench Press (Dumbell)</h4>
+            <h4>Decline Bench Press (Machine)</h4>
+            <h4>Chest Fly (Machine)</h4>
+          </div>
+        </div>
+
+        <div class="partie">
+            <h3>Ramena</h3>
+          <div class="cviky">
+            <h4>Shoulder Press (Dumbell)</h4>
+            <h4>Lateral Raise (Dumbell)</h4>
+          </div>
+        </div>
+
+        <div class="partie">
+            <h3>Triceps</h3>
+          <div class="cviky">
+            <h4>Triceps Rope Pushdown</h4>
+            <h4>Skullcrusher (Barbell)</h4>
+          </div>
+        </div>
+    </div>
+    
+<!-- #endregion -->
+
+    <!-- #region Pátek -->
+
+    <div class="dny">
+        <h2>Pátek <span class="den-popis">- Záda | Biceps | Předloktí</span></h2>
+
+          <div class="partie">
+            <h3>Záda</h3>
+          <div class="cviky">
+            <h2>Lat pulldown - Close Grip (Cable)</h2>
+            <h2>Bent Over Row (Barbell)</h2>
+            <h2>Rear Delt Reverse Fly (Machine)</h2>
+          </div>
+        </div>
+
+        <div class="partie">
+            <h3>Biceps</h3>
+          <div class="cviky">
+            <h3>Bicep Curl (Dumbell)</h3>
+            <h3>Hammer Curl (Dumbell)</h3>
+          </div>
+        </div>
+          
+        <div class="partie">
+            <h3>Předloktí</h3>
+          <div class="cviky">
+            <h3>Behind the Back Wrist Curl (Barbell)</h3>
+            <h3>Reverse Curl (Cable)</h3>
+          </div>
+        </div>
+          </div>
+          <!-- #endregion -->
+
+          
+
+
+
+
+         </main>
+
+      <button class="panel-backdrop" id="settings-backdrop" type="button" aria-label="Zavřít nastavení" hidden></button>
+      <aside class="settings-panel" id="settings-panel" aria-labelledby="settings-title" hidden>
+        <div class="panel-heading">
+          <h2 id="settings-title">Nastavení</h2>
+          <button class="settings-close" type="button" aria-label="Zavřít nastavení">&times;</button>
+        </div>
+        <label class="theme-setting" for="theme-toggle">
+          <span>Tmavý režim</span>
+          <span class="theme-switch">
+            <input id="theme-toggle" type="checkbox" role="switch" aria-label="Tmavý režim">
+            <span class="switch-track" aria-hidden="true"></span>
+          </span>
+        </label>
+      </aside>
+
+      <script src="script.js" defer></script>
+
+
+</body>
+</html>
